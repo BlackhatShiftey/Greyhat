@@ -1,12 +1,14 @@
 # GREYHAT hardware · Rev 1
 
+**Current enclosure layout: Rev C.** Open mechanical/GREYHAT-C.FCStd for the 3D assembly or drawings/GREYHAT-C-review.pdf for the illustrated review. mechanical/build_case.py controls the geometry. Older drawings retain their original interface proposals.
+
 Open **electrical/GREYHAT.kicad_pro** in KiCad. The schematic contains the Raspberry Pi 4 Model B header from the KiCad connector library. J1 represents the host interface and is excluded from carrier PCB placement. Its graphic groups pins by function. Use physical pin numbers when preparing a harness. The drawing is an interface reference, with no wires assigned yet.
 
 | Work | Editable source | Review output |
 | --- | --- | --- |
 | Pin assignments, power and harness | electrical/GREYHAT.kicad_sch | drawings/GREYHAT-host-draft.pdf |
 | Carrier footprints, routing and board outline | electrical/GREYHAT.kicad_pcb (empty starter) | Placement drawing and assembled STEP after layout |
-| Case, mounting and external ports | mechanical/GREYHAT-case.scad | drawings/GREYHAT-case.pdf (Rev A interface drawing) |
+| Case, mounting and external ports | mechanical/build_case.py and generated GREYHAT-C.FCStd | drawings/GREYHAT-C-review.pdf |
 
 ## Linux setup
 

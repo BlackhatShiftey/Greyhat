@@ -1,11 +1,14 @@
-# Rev 1 enclosure
+# Rev C mechanical source
 
-Edit GREYHAT-case.scad for enclosure interface changes. Its parameter block controls the dimensions and the PDF export instructions are in the header. The earlier packaging study records the concept. Use this source for current geometry and retain provisional status until verified.
+Open GREYHAT-C.FCStd in FreeCAD. Hide the Display lid and Housing groups to see the internals. Select a component by name in the model tree. Use GREYHAT-C.step in other solid CAD systems. All sizes are in millimetres. The placement source is build_case.py. Regenerate both CAD files with the command in its header. The older OpenSCAD sheet and interior PDFs document the superseded Rev A/B layout.
 
-After schematic review and board placement, import the carrier STEP and each module's measured or manufacturer geometry into FreeCAD. Set the board mounting plane and one identified mounting-hole center as assembly datums. Record units in millimetres.
+| Face | Rev C placement | Open decisions |
+| --- | --- | --- |
+| Front | Provisional display in removable bezel | Screen model, touch interface and mounting pattern |
+| Bottom | Four USB-A and one USB-C panel receptacle | Select lead lengths, hub or Pi port assignment, data rates, and whether USB-C supplies power or carries data |
+| Right | Pi Ethernet extension plus two auxiliary RJ45 positions | Choose couplers, adapters or switch, plug depth and route. The extra jacks have no defined network function yet. |
+| Top | Antenna row toward display, two GPIO connector banks toward rear | Select rail connector, pitch, pin count, ground positions, keying, voltage and antenna style |
+| Inside | Pi, S3, RP2350, two C5 boards, radio options, hub, four accessory reserves and protected battery envelope | Replace placeholders with identified parts, add wiring, mounting hardware, cable keepouts and thermal clearance |
+| Pi underside | Native microSD with internal service access | Verify card withdrawal space with adjacent modules fitted |
 
-Position the Pi so its USB and Ethernet ports open directly through the side wall. Check with the actual plugs inserted. Model the antenna connection as fitted to the selected module, including pigtail bend and panel hardware if used. Measure display bezel, connector heights, underside clearance and cable paths before placing standoffs or cutting openings.
-
-Use the OpenSCAD reference when building the FreeCAD assembly. Record approved interface changes in the reference first. Use TechDraw for a dimensioned mounting plan, panel cutouts and an assembly section showing lid clearance. Export a small port-and-standoff test piece to STL first. Check it with the actual board, plugs and fasteners. Once the fit is confirmed, export the base and lid separately and slice for the actual printer, nozzle and material.
-
-The two-page interior drawing uses the `inside` and `access` views of GREYHAT-case.scad. Pass each view to OpenSCAD with -D, render both SVGs as described in the source header, and combine the PDFs in that order. GH-M02 locates the modules. GH-M03 covers display, rail and service access.
+Right side groups the panel jacks near the Pi native LAN connector. The Pi retains its fixed native USB and Ethernet sockets. Bottom USB and side Ethernet use panel interconnects. Each auxiliary port requires actual backing hardware. The rear mechanical strips from earlier studies are superseded by top GPIO access. Contact geometry is illustrative only. Cutouts follow provisional connector envelopes. Screen and board stack heights, supports, battery retention, ventilation and cable routing remain for detailed design.
