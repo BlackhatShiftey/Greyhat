@@ -1,0 +1,8 @@
+*.kicad_prl
+*.lck
+~*.lck
+*-backups/
+fp-info-cache
+*.FCBak
+*.FCStd1
+build/
