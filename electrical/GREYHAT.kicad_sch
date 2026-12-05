@@ -1490,7 +1490,7 @@
 		)
 		(uuid "0b2ebbfe-3e36-4d4b-b9bf-89bd378294aa")
 	)
-	(text "Perfboard placement"
+	(text "70 x 90 mm perfboard placement"
 		(exclude_from_sim no)
 		(at 157 60 0)
 		(effects
