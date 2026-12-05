@@ -1,0 +1,871 @@
+(kicad_sch (version 20250114) (generator eeschema)
+(uuid 187ec464-824d-4aaf-b6eb-9a01b20f1d1f) (paper "A4") (title_block (title "GREYHAT | Host interface") (rev "1 - draft"))
+(lib_symbols 	(symbol "Connector:Raspberry_Pi_4"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at -17.526 48.768 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "Raspberry_Pi_4"
+			(at 15.748 -26.416 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" ""
+			(at 70.104 -47.498 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://datasheets.raspberrypi.com/rpi4/raspberry-pi-4-datasheet.pdf"
+			(at 15.748 -32.258 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "Raspberry Pi 4 Model B"
+			(at 15.748 -29.718 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "SBC RPi"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "PinHeader*2x20*P2.54mm*Vertical* PinSocket*2x20*P2.54mm*Vertical*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Raspberry_Pi_4_0_1"
+			(rectangle
+				(start -30.48 25.4)
+				(end 30.48 -25.4)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "Raspberry_Pi_4_1_1"
+			(pin bidirectional line
+				(at -33.02 22.86 0)
+				(length 2.54)
+				(name "GPIO12/PWM0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "32"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 20.32 0)
+				(length 2.54)
+				(name "GPIO13/PWM1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "33"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 15.24 0)
+				(length 2.54)
+				(name "GPIO14/UART_TXD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 12.7 0)
+				(length 2.54)
+				(name "GPIO15/UART_RXD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 7.62 0)
+				(length 2.54)
+				(name "GPIO16/SPI1_~{CE2}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "36"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 5.08 0)
+				(length 2.54)
+				(name "GPIO17/SPI1_~{CE1}"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 2.54 0)
+				(length 2.54)
+				(name "GPIO18/SPI1_~{CE0}/PCM_CLK/PWM0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 0 0)
+				(length 2.54)
+				(name "GPIO19/SPI1_MISO/PCM_FS"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "35"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 -2.54 0)
+				(length 2.54)
+				(name "GPIO20/SPI1_MOSI/PCM_DIN/PWM1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "38"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 -5.08 0)
+				(length 2.54)
+				(name "GPIO21/SPI1_SCLK/PCM_DOUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "40"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 -10.16 0)
+				(length 2.54)
+				(name "GPIO22/SDIO_CLK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 -12.7 0)
+				(length 2.54)
+				(name "GPIO23/SDIO_CMD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 -15.24 0)
+				(length 2.54)
+				(name "GPIO24/SDIO_DAT0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 -17.78 0)
+				(length 2.54)
+				(name "GPIO25/SDIO_DAT1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 -20.32 0)
+				(length 2.54)
+				(name "GPIO26/SDIO_DAT2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "37"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -33.02 -22.86 0)
+				(length 2.54)
+				(name "GPIO27/SDIO_DAT3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -27.94 90)
+				(length 2.54)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -27.94 90)
+				(length 2.54)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -27.94 90)
+				(length 2.54)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -27.94 90)
+				(length 2.54)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -27.94 90)
+				(length 2.54)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "34"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -27.94 90)
+				(length 2.54)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "39"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 0 -27.94 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -27.94 90)
+				(length 2.54)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 33.02 22.86 180)
+				(length 2.54)
+				(name "5V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 33.02 22.86 180)
+				(length 2.54)
+				(hide yes)
+				(name "5V"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 33.02 20.32 180)
+				(length 2.54)
+				(name "3V3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 33.02 20.32 180)
+				(length 2.54)
+				(hide yes)
+				(name "3V3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 33.02 15.24 180)
+				(length 2.54)
+				(name "ID_SD_I2C0/GPIO00"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 33.02 12.7 180)
+				(length 2.54)
+				(name "ID_SC_I2C0/GPIO01"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 33.02 7.62 180)
+				(length 2.54)
+				(name "SDA_I2C1/GPIO02"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 33.02 5.08 180)
+				(length 2.54)
+				(name "SCL_I2C1/GPIO03"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 33.02 0 180)
+				(length 2.54)
+				(name "GPCLK0/GPIO04"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 33.02 -2.54 180)
+				(length 2.54)
+				(name "GPCLK1/GPIO05"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 33.02 -5.08 180)
+				(length 2.54)
+				(name "GPCLK2/GPIO06"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "31"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 33.02 -10.16 180)
+				(length 2.54)
+				(name "~{CE1}_SPI0/GPIO07"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 33.02 -12.7 180)
+				(length 2.54)
+				(name "~{CE0}_SPI0/GPIO08"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 33.02 -15.24 180)
+				(length 2.54)
+				(name "MISO_SPI0/GPIO09"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 33.02 -17.78 180)
+				(length 2.54)
+				(name "MOSI_SPI0/GPIO10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 33.02 -20.32 180)
+				(length 2.54)
+				(name "SCLK_SPI0/GPIO11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	))
+(text "GREYHAT   /   Rev 1 electrical design" (at 27 27 0) (effects (font (size 2.7 2.7)) (justify left)) (uuid 39ecb314-f385-454a-8a6a-13c062727cb8))
+(text "Open interfaces" (at 165 61 0) (effects (font (size 2 2)) (justify left)) (uuid 5d6e1121-cd31-4b66-bac5-b7cf7049c157))
+(text "ESP32-S3 board: identify variant and headers." (at 165 73 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid 628a717f-5534-4f2c-9182-86e1b4324b02))
+(text "Radio: verify module pin 1 and supply requirements." (at 165 82 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid c1ec0fbb-86a4-43e7-b4c7-9097c4d69241))
+(text "Power: select input and size each rail." (at 165 91 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid 4c681992-86ce-4697-934f-0b725f58ec02))
+(text "Display: select part and interface." (at 165 100 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid fac5002d-3ab1-4412-8a31-4cdfdf8ca985))
+(text "DRAFT   /   Header reference only. Wiring and power are pending." (at 27 155 0) (effects (font (size 1.7 1.7)) (justify left)) (uuid c7531d96-a87b-4509-b257-ccd1217f3b9e))
+(symbol (lib_id "Connector:Raspberry_Pi_4") (at 86.36 93.98 0) (unit 1)
+(in_bom yes) (on_board no) (dnp no) (uuid e6b2b9fa-9602-435c-b3aa-2c800cc6c6e7)
+(property "Reference" "J1" (at 53.34 59.69 0) (effects (font (size 1.27 1.27))))
+(property "Value" "Raspberry Pi 4 Model B" (at 86.36 132.08 0) (effects (font (size 1.27 1.27))))
+(pin "32" (uuid 07ef02b2-a879-4f23-ae68-0bd70a31b2c1))
+(pin "33" (uuid 94fce996-5d41-4c7a-a58f-756562062595))
+(pin "8" (uuid 6d415f8b-9388-49e8-b0e9-dc4803c6ead8))
+(pin "10" (uuid 95d4f753-2601-4e37-956b-cf2a773e2932))
+(pin "36" (uuid ca392b11-8893-4547-869e-12125068fd35))
+(pin "11" (uuid a448b03b-fa8f-46e1-ac5d-103fe047f799))
+(pin "12" (uuid 3a9e7879-2b48-4ddf-a1bb-f18997471cf6))
+(pin "35" (uuid cb8ffe29-b90e-4d13-83fd-b562003b25e8))
+(pin "38" (uuid d1a96179-0c1c-4f6d-8ac2-444535017837))
+(pin "40" (uuid 12930581-5d35-472a-893c-9025513cf470))
+(pin "15" (uuid d60253b5-e40d-4114-be00-ce58170a43da))
+(pin "16" (uuid 4ae857da-4394-49a2-b0fd-5feb10a70873))
+(pin "18" (uuid 8089d825-ed90-475c-9a9f-dbb84e5cabaf))
+(pin "22" (uuid 67092aa6-2a89-4ba5-b87b-8f850014066c))
+(pin "37" (uuid 7ff34ec0-c08b-4e23-83c0-b234fd0ea1ba))
+(pin "13" (uuid 4b9f8f38-2b13-4c30-8aee-dd6edddc732b))
+(pin "14" (uuid ddcdbc37-efb4-4be4-9ddc-4bb0c3c2b9f0))
+(pin "20" (uuid 6b28bd93-cc83-4613-b09f-8989eff60386))
+(pin "25" (uuid feaea054-504a-4019-90ff-5e1b07131950))
+(pin "30" (uuid 6cea72f0-03dc-4001-a713-51b16413a0ed))
+(pin "34" (uuid e3ea2138-0437-4757-9f83-579edf187306))
+(pin "39" (uuid 82456122-8840-4cc1-9ea8-c81f925f6347))
+(pin "6" (uuid 9171206c-89d4-45fe-9ca1-7293f697bb2d))
+(pin "9" (uuid d6e5940a-a1d0-4a6e-b0f4-d51ea9c6f544))
+(pin "2" (uuid a3ab5db7-bb93-4174-8987-f6274252ec1f))
+(pin "4" (uuid cc8b68a7-583e-4fed-b7d9-3bbe00fdc861))
+(pin "1" (uuid 9eeb4df8-e844-4e04-9f17-57bc26bd982d))
+(pin "17" (uuid 407a4539-1b69-455c-b946-73a24b4a865a))
+(pin "27" (uuid 283ebe91-6724-49e5-8d03-892265cce922))
+(pin "28" (uuid 6cf46d22-5714-47e8-b748-08f533ee443e))
+(pin "3" (uuid 6bddb572-7043-476e-9300-e201e034f884))
+(pin "5" (uuid 35ed720b-77b3-458b-9e00-54a2a51a6d8c))
+(pin "7" (uuid 2c939039-68d1-44ca-bdc8-313708e32928))
+(pin "29" (uuid 13bde7c5-75a2-4d74-ab15-9c20b7fb1811))
+(pin "31" (uuid 0cbed6e5-2923-4a1f-af47-1758433bd66d))
+(pin "26" (uuid f63fb4c0-34fa-4966-b22e-f3357aec4c43))
+(pin "24" (uuid 94fe16a0-1089-4efd-ac03-0da529817e42))
+(pin "21" (uuid e7fb290a-cff7-49ce-8c59-933169efdddf))
+(pin "19" (uuid 6ede4908-6346-470a-9a22-855e5d9f671e))
+(pin "23" (uuid c5cbaf11-9d5b-47c1-ba53-18bc7c9fafa2))
+(instances (project "GREYHAT" (path "/187ec464-824d-4aaf-b6eb-9a01b20f1d1f" (reference "J1") (unit 1)))))
+(sheet_instances (path "/" (page "1"))))
