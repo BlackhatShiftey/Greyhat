@@ -1,5 +1,5 @@
 // GREYHAT enclosure | GH-M01 | Rev A | canonical mechanical reference
-// Units: mm. Use "sheet" for drawing export or "pi" for board references in assemblies.
+// Units: mm. Use "inside" for the interior map, "sheet" for the interface drawing or "pi" for board references in assemblies.
 // Export from repo root with: openscad -o build/case.svg mechanical/GREYHAT-case.scad
 // For solid drawing ink, run: sed -i 's/stroke="black" fill="lightgray"/stroke="none" fill="black"/g' build/case.svg
 // Then: inkscape build/case.svg --export-filename=drawings/GREYHAT-case.pdf
@@ -79,6 +79,69 @@ module sheet() {
     label([8,15],"SOURCES   /   Raspberry Pi 4 Model B datasheet RP-008341-DS-1, fig. 1   |   GREYHAT Rev 1 mechanical packaging study, views A and C",2.7);
     label([8,7],"Mechanical authority: mechanical/GREYHAT-case.scad     |     Electrical authority: electrical/GREYHAT.kicad_sch",2.7);
 }
+// GH-M02 uses the placements in packaging study B, rounded to whole mm.
+// Case datum = lower left in front view. Values below are planning envelopes.
+pi_xy = [151,27];
+radio_names = ["C5 / 1","C5 / 2","nRF / 1","nRF / 2","CC1101","SX1262","Spare","Spare"];
+module zone(xy, size, title, note) {
+    translate(xy) {
+        outline(size);
+        label([3,size.y/2+1],title,3.3);
+        label([3,size.y/2-6],note,2.6);
+    }
+}
+module inside() {
+    outline([360,218]);
+    label([9,203],"GREYHAT  /  Interior placement",6.2);
+    label([9,195],"GH-M02   /   REV A      |      Front view with display removed      |      Units: mm",3);
+    line([9,191],[351,191]);
+    translate([10,26]) {
+        outline([body.x,body.y],r=24,w=.8);
+        for(i=[0:len(radio_names)-1]) translate([15+i*27,105]) {
+            outline([22,48]);
+            label([2,22],radio_names[i],3);
+            if(i<6) {
+                line([11,49],[11,53]);
+                line([8.8,51],[11,53]);
+                line([13.2,51],[11,53]);
+            }
+        }
+        zone([22,25],[55,30],"ESP32-S3","Controller reserve");
+        zone([83,25],[58,30],"Powered USB hub","Module reserve");
+        zone([22,64],[119,31],"GNSS / NFC / audio / RTC","Shared placement reserve");
+        translate([213,86]) {
+            outline([27,14]); label([2,5],"LAN 2*",3.1);
+        }
+        translate(pi_xy) {
+            pi_ref();
+            label([9,30],"Raspberry Pi 4B",4);
+            label([9,23],str(pcb.x," x ",pcb.y," PCB"),3);
+            for(i=[0:2]) label([64,port_y[i]-1],port_name[i],2.8);
+        }
+        label([22,9],"Rear layer: battery behind electronics; pack dimensions open.",3);
+    }
+    label([258,177],"Reading the plan",4.2);
+    label([258,165],"TOP EDGE",3.3);
+    label([258,157],"Arrows show antenna direction.",2.9);
+    label([258,150],"Slot outlines reserve space only.",2.9);
+    label([258,143],"Board and jack fit need measurement.",2.9);
+    label([258,130],"RIGHT WALL",3.3);
+    label([258,122],"Pi ports face the case side.",2.9);
+    label([258,115],"Crosses locate its four mount centers.",2.9);
+    label([258,108],"*LAN 2 is a separate adapter reserve.",2.9);
+    label([258,95],"DEPTH ORDER",3.3);
+    label([258,87],"Front: display and bezel",2.9);
+    label([258,80],"Middle: boards and connectors",2.9);
+    label([258,73],"Rear: battery and service access",2.9);
+    label([258,60],"FIT STATUS",3.3);
+    label([258,52],str("Outer envelope ",body.x," x ",body.y," x ",body.z,"."),2.9);
+    label([258,45],"Case size and all placements provisional.",2.9);
+    label([258,38],"Confirm plug, cable and lid clearances.",2.9);
+    line([9,20],[351,20]);
+    label([9,12],"Placement source: GREYHAT Rev 1 packaging study, view B. Pi geometry: RP-008341-DS-1, figure 1.",2.8);
+    label([9,5],"C5 and nRF pairs, optional modules and spare slots carry forward the concept inventory. Quantities and module sizes await confirmation.",2.6);
+}
 if (view=="sheet") sheet();
+else if (view=="inside") inside();
 else if (view=="pi") pi_ref();
 else assert(false,"Unknown view");
