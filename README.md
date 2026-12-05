@@ -6,7 +6,7 @@ Open **electrical/GREYHAT.kicad_pro** in KiCad. The schematic contains the Raspb
 | --- | --- | --- |
 | Pin assignments, power and harness | electrical/GREYHAT.kicad_sch | drawings/GREYHAT-host-draft.pdf |
 | Carrier footprints, routing and board outline | electrical/GREYHAT.kicad_pcb (empty starter) | Placement drawing and assembled STEP after layout |
-| Case, mounting and external ports | FreeCAD assembly under mechanical/ after placement | Dimensioned views and printable parts |
+| Case, mounting and external ports | mechanical/GREYHAT-case.scad | drawings/GREYHAT-case.pdf (Rev A interface drawing) |
 
 ## Linux setup
 
